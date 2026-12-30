@@ -32,7 +32,7 @@ Lab work from Centrale Lille and Cranfield University, in English, with executed
 | [signal-representations-and-inverse-problems](https://github.com/ugo-roccamatisi/signal-representations-and-inverse-problems) | STFT, wavelets, sparse source separation, inverse problems |
 | [fourier-neural-operator-darcy](https://github.com/ugo-roccamatisi/fourier-neural-operator-darcy) | Operator learning: (T)FNO vs U-Net on Darcy flow, zero-shot super-resolution |
 | [rnn-weather-forecasting](https://github.com/ugo-roccamatisi/rnn-weather-forecasting) | GRU and LSTM weather forecasting, scheduled sampling |
-| [mini-gpt-transformers](https://github.com/ugo-roccamatisi/mini-gpt-transformers) | Character-level GPT from scratch, ablations, GPT-2 fine-tuning |
+| [mini-gpt-transformers](https://github.com/ugo-roccamatisi/mini-gpt-transformers) | Character-level GPT from scratch, ablations, GPT-2 fine-tuning code (not yet run) |
 | [decision-and-machine-learning](https://github.com/ugo-roccamatisi/decision-and-machine-learning) | Regression, classification, trees and forests, PCA |
 | [statistical-estimation](https://github.com/ugo-roccamatisi/statistical-estimation) | EM for Gaussian mixtures, kernel density estimation |
 | [advanced-statistical-estimation](https://github.com/ugo-roccamatisi/advanced-statistical-estimation) | Monte Carlo, MCMC, Gibbs sampling, variational inference |
