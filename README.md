@@ -26,7 +26,7 @@ The public repository contains a sanitized and reproducible pipeline. Airbus fli
 
 ## Coursework
 
-Lab work from Centrale Lille and Cranfield University, in English, with executed notebooks and a summary of the results in each README. The signal processing and statistical estimation repositories are self-study based on Centrale Lille course material.
+Lab work from Centrale Lille and Cranfield University, in English, with executed notebooks and a summary of the results in each README. The two statistical estimation repositories are self-study based on Centrale Lille course material.
 
 | Repository | Topics |
 | --- | --- |
